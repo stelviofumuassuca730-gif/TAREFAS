@@ -1,0 +1,127 @@
+body {
+    background: #eaeaea;
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* CARD */
+.card {
+    display: flex;
+    gap: 50px;
+    background: #f5f5f5;
+    padding: 40px;
+    border-radius: 25px;
+    border: 2px solid #333;
+    width: 800px;
+}
+
+/* LEFT */
+.form-section {
+    flex: 1;
+}
+
+h3 {
+    margin: 15px 0 5px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid #ccc;
+}
+
+/* erro */
+.error-input {
+    border: 2px solid red;
+    color: red;
+}
+
+.error-text {
+    color: red;
+    font-size: 14px;
+}
+
+/* input com ícone */
+.input-icon {
+    position: relative;
+}
+
+.eye {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    cursor: pointer;
+}
+
+/* botão */
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 15px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 16px;
+}
+
+/* RIGHT */
+.progress-section {
+    width: 250px;
+    text-align: center;
+}
+
+/* círculo */
+.circle {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin: 1.2em;
+}
+
+svg {
+    transform: rotate(-deg);
+}
+
+circle {
+    fill: none;
+    stroke: #ccc;
+    stroke-width: 8;
+}
+
+.progress {
+    stroke: black;
+    stroke-dasharray: 314;
+    stroke-dashoffset: 110; /* 65% */
+}
+
+/* texto dentro */
+.percent {
+    position: absolute;
+    top: 40%;
+    left: 35%;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* texto */
+.title {
+    margin-top: 10px;
+}
+
+/* tarefas */
+.tasks {
+    margin-top: 20px;
+    background: #ddd;
+    padding: 15px;
+    border-radius: 20px;
+}
+
+.done {
+    text-decoration: line-through;
+    color: gray;
+}

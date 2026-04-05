@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile UI</title>
+<link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="form-section">
+        <h3>Full Name</h3>
+        <input type="text" placeholder="What should we call you?">
+
+        <h3>Email</h3>
+        <input class="error-input" type="email" value="john@doe.com">
+        <p class="error-text">Email is already taken</p>
+
+        <h3>Enter Password</h3>
+        <div class="input-icon">
+            <input type="password" placeholder="xxxxxxxx">
+            <span class="eye">👁</span>
+        </div>
+
+        <h3>Confirm Password</h3>
+        <div class="input-icon">
+            <input type="password" placeholder="xxxxxxxx">
+            <span class="eye">👁</span>
+        </div>
+
+        <button>Update Profile</button>
+    </div>
+
+   
+    <div class="progress-section">
+
+        <div class="circle">
+            <svg>
+                <circle cx="60" cy="60" r="50"></circle>
+                <circle cx="60" cy="60" r="50" class="progress"></circle>
+            </svg>
+            <div class="percent">65%</div>
+        </div>
+
+        <p class="title">Profile Completeness</p>
+
+        <div class="tasks">
+            <p class="done">Create Account</p>
+            <p class="done">Update Roadmap Progress</p>
+            <p class="done">Setup Public Profile</p>
+            <p>Complete your first project</p>
+            <p>Invite your Friends</p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
